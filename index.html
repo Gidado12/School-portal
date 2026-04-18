@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testbased Student Portal</title>
+    <style>
+        :root {
+            --afit-blue: #003366;
+            --afit-light-blue: #00509e;
+            --white: #ffffff;
+            --gray-bg: #f4f6f9;
+        }
+        body { font-family: Arial, sans-serif; margin: 0; background-color: var(--gray-bg); }
+        header { background-color: var(--afit-blue); color: var(--white); padding: 15px 30px; display: flex; justify-content: space-between; align-items: center; }
+        .logo-text { font-size: 24px; font-weight: bold; }
+        nav { background-color: var(--afit-light-blue); padding: 10px 30px; }
+        nav a { color: var(--white); text-decoration: none; margin-right: 20px; font-weight: bold; }
+        nav a:hover { text-decoration: underline; }
+        .container { max-width: 1000px; margin: 30px auto; display: grid; grid-template-columns: 2fr 1fr; gap: 20px; padding: 0 20px; }
+        .main-content, .sidebar { background: var(--white); padding: 20px; border-radius: 5px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        h2 { color: var(--afit-blue); border-bottom: 2px solid var(--afit-light-blue); padding-bottom: 5px; }
+        .login-form input { width: 90%; padding: 10px; margin: 10px 0; border: 1px solid #ccc; border-radius: 4px; }
+        .login-form button { background-color: var(--afit-blue); color: var(--white); border: none; padding: 10px 20px; width: 95%; border-radius: 4px; cursor: pointer; font-size: 16px; }
+        .login-form button:hover { background-color: var(--afit-light-blue); }
+        footer { background-color: var(--afit-blue); color: var(--white); text-align: center; padding: 15px; margin-top: 40px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo-text">Testbased Institute of Technology (TFIT)</div>
+    <div>Student Portal</div>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Admissions</a>
+    <a href="#">Academics</a>
+    <a href="#">e-Library</a>
+    <a href="#">Contact Us</a>
+</nav>
+
+<div class="container">
+    <div class="main-content">
+        <h2>Welcome to the TFIT Portal</h2>
+        <p>Access your academic records, course registration, and campus updates here. This system is currently serving as a target environment for network performance and security testing.</p>
+        
+        <h3>Latest Announcements</h3>
+        <ul>
+            <li><strong>Network Security:</strong> DDoS mitigation mechanisms are actively being tested on this domain.</li>
+            <li><strong>Course Registration:</strong> Portal closes on Friday at 23:59 WAT.</li>
+            <li><strong>Examinations:</strong> CYB 405 and CYB 407 results have been ratified by the senate.</li>
+        </ul>
+    </div>
+
+    <div class="sidebar">
+        <h2>Student Login</h2>
+        <div class="login-form">
+            <input type="text" placeholder="Matriculation No. (e.g., U22CYS1133)">
+            <input type="password" placeholder="Password">
+            <button>Login</button>
+        </div>
+        <p style="font-size: 12px; margin-top: 15px; color: #666;">
+            <strong>System Admin:</strong> Dauda Gidado Yahaya<br>
+            <strong>Node:</strong> Nginx Web Server
+        </p>
+    </div>
+</div>
+
+<footer>
+    &copy; 2026 Test based Institute of Technology, Kaduna. All Rights Reserved.
+</footer>
+
+</body>
+</html>
